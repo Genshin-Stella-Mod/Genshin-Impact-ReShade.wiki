@@ -4,7 +4,7 @@ Our mod pack is designed to enhance your gameplay experience in Genshin Impact b
 
 One of the standout features of our mod pack is its ability to unlock FPS and improve overall game performance 🚀. 
 
-Please note that while the FPS unlocker and Reshade components are not created by us, our mod pack is specifically designed to work seamlessly with these tools to provide an optimal gaming experience.
+Please note that while the FPS unlocker and ReShade components are not created by us, our mod pack is specifically designed to work seamlessly with these tools to provide an optimal gaming experience.
 
 We are dedicated to providing our users with the best possible experience and are committed to providing ongoing support and assistance. If you encounter any issues with the mod pack or have any questions, please don't hesitate to reach out to us on our GitHub page. Our team is always happy to help! 😊
 
