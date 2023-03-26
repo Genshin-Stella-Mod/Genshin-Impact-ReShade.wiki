@@ -9,3 +9,14 @@ Please note that while the FPS unlocker and Reshade components are not created b
 We are dedicated to providing our users with the best possible experience and are committed to providing ongoing support and assistance. If you encounter any issues with the mod pack or have any questions, please don't hesitate to reach out to us on our GitHub page. Our team is always happy to help! 😊
 
 Thank you for choosing the Genshin Stella Mod Pack. We're confident that you'll love the enhanced visuals and immersive gameplay experience that our mod pack provides.
+
+# FPS unlocker
+Unlocking FPS in games can be a great way to improve your gaming experience by increasing the smoothness of gameplay and reducing input lag. However, it's important to note that FPS unlockers should only be used in certain circumstances and with certain hardware.
+
+One important consideration when it comes to unlocking FPS is the refresh rate of your monitor. If you have a monitor with a refresh rate of 60Hz or lower, unlocking FPS may not have any noticeable effect on your gameplay experience. However, if you have a monitor with a higher refresh rate, such as 120Hz or 144Hz, unlocking FPS can make a significant difference in terms of the smoothness and responsiveness of your gameplay.
+
+It's also worth noting that unlocking FPS can sometimes cause instability in games, particularly in games that are poorly optimized or that use a lot of system resources. In some cases, unlocking FPS can even cause game crashes or other issues, so it's important to proceed with caution when using FPS unlockers.
+
+Another consideration when it comes to unlocking FPS is the impact on your hardware. Running games at higher frame rates can put additional strain on your CPU and GPU, which can cause your system to run hotter and potentially reduce its lifespan. If you're planning on unlocking FPS, it's important to make sure that your system is equipped to handle the increased load.
+
+In summary, unlocking FPS can be a great way to improve your gaming experience, but it's important to do so only when it makes sense for your hardware and monitor. If you have a monitor with a higher refresh rate, unlocking FPS can make a significant difference in terms of smoothness and responsiveness. However, if you have a lower refresh rate monitor or are experiencing stability issues, unlocking FPS may not be the best option. As with any gaming tweak or modification, it's important to proceed with caution and be aware of the potential risks and downsides.
