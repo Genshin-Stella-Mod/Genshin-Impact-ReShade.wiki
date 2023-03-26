@@ -1,1 +1,5 @@
-Welcome to the Genshin-Impact-ReShade wiki!
+Stella Mod is a popular mod for the popular video game Genshin Impact, which enhances the game's graphics and performance. Developed by Sefinek, Stella Mod utilizes ReShade, a popular post-processing tool, to add a variety of visual effects to the game, such as ambient occlusion, depth of field, and color correction. Additionally, Stella Mod comes bundled with an FPS unlocker, which enables players to bypass the game's 60 FPS limit and experience the game at higher framerates.
+
+Stella Mod has gained a lot of popularity among Genshin Impact players due to its ability to improve the game's visuals and overall performance. It offers a vast array of customization options, allowing players to fine-tune the mod to their specific preferences. However, it's essential to note that the mod is still in beta and may not be completely stable.
+
+In this wiki, we'll guide you through the process of installing and configuring Stella Mod on your computer. We'll also provide some tips and tricks to help you get the most out of the mod and enhance your Genshin Impact experience.
