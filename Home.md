@@ -1,1 +1,1 @@
-Welcome to the Genshin-Impact-ReShade wiki!
+Welcome to the Genshin-Impact-ReShade wiki! 🎉
