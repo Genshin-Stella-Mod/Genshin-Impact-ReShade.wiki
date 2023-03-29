@@ -1,1 +1,1 @@
-<div align="center">Copyright 2023 © by <a href="https://sefinek.net" title="Go to www.sefinek.net">sefinek.net</a>. All Rights Reserved.</div>
+<div align="center">Copyright 2023 © by <a href="https://sefinek.net" title="Go to www.sefinek.net">Sefinek</a>. All Rights Reserved.</div>
